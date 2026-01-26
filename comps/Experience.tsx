@@ -9,7 +9,13 @@ const Experience = () => {
     const [activeTab, setActiveTab] = useState('professional');
     const [visibleItems, setVisibleItems] = useState<number[]>([]);
     const [showAll, setShowAll] = useState(false);
-    const initialShowCount = 3; // Show first 3 items initially
+    const [mounted, setMounted] = useState(false);
+    const initialShowCount = 4; // Show first 4 items initially
+
+    // Set mounted after hydration
+    useEffect(() => {
+        setMounted(true);
+    }, []);
 
     // Effect for tab changes - reset everything
     useEffect(() => {
@@ -19,6 +25,8 @@ const Experience = () => {
 
     // Effect for observer - reinitialize when items change
     useEffect(() => {
+        if (!mounted) return;
+        
         const observer = new IntersectionObserver(
             (entries) => {
                 entries.forEach((entry) => {
@@ -35,7 +43,7 @@ const Experience = () => {
         elements.forEach((el) => observer.observe(el));
 
         return () => observer.disconnect();
-    }, [activeTab, showAll]);
+    }, [activeTab, showAll, mounted]);
 
     const professionalExperiences = experience.experience.filter(exp => exp.category === 'professional');
     const volunteerExperiences = experience.experience.filter(exp => exp.category === 'volunteer');
@@ -156,7 +164,7 @@ const Experience = () => {
                             key={exp.name}
                             data-index={index}
                             className={`experience-item transition-all duration-1000 ${
-                                visibleItems.includes(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+                                !mounted || visibleItems.includes(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                             }`}
                         >
                             <div className="group glass rounded-2xl p-4 sm:p-6 hover:shadow-glow transition-all duration-300 transform hover:scale-105 h-full">

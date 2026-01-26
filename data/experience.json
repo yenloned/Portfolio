@@ -1,6 +1,30 @@
 {
     "experience":[
         {
+            "name": "PetWellHK",
+            "title": "Developer",
+            "mode": "Part-time",
+            "time": "Nov 2025 - Present",
+            "present": true,
+            "location": "Hong Kong SAR, Remote",
+            "techs": ["Expo", "React Native", "TypeScript", "TailwindCSS", "GraphQL", "AWS"],
+            "link": "https://petwellhk.com/",
+            "category": "volunteer",
+            "description": "Launched and scaled a mobile app for pet owners, automating registration and core features with AWS, achieving 2,000+ installs."
+        },
+        {
+            "name": "Hitachi Rail",
+            "title": "Assoicate Software Engineer",
+            "mode": "Contract",
+            "time": "Sep 2025 - Present",
+            "present": true,
+            "location": "Hong Kong SAR, ON",
+            "techs": ["Python", "Jenkins", "Kubernetes", "Docker", "UNIX", "VBA"],
+            "link": "https://www.hitachirail.com/",
+            "category": "professional",
+            "description": "Automated and optimised MTR station workflows with Python, Jenkins, Kubernetes, and Docker, enhancing deployment reliability and data processing efficiency."
+        },
+        {
             "name": "FDM Group",
             "title": "Consultant",
             "mode": "Full-time",
@@ -17,7 +41,7 @@
             "title": "Core Web Developer",
             "mode": "Part-time",
             "time": "Oct 2022 - Dec 2023",
-            "present": true,
+            "present": false,
             "location": "Hong Kong SAR, Remote",
             "techs": ["TypeScript", "NextJS", "CSS"],
             "link": "https://usthing.xyz/",
