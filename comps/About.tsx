@@ -1,20 +1,12 @@
 import { useState, useEffect } from 'react'
 import { Element } from 'react-scroll'
-import about from '../data/about.json'
 
 const About = () =>{
-    // Initialize question_num based on the actual number of questions in the JSON file
-    const [question_num, setQuestion_num] = useState<number>(Math.floor(Math.random() * about.about.length));
     const [isVisible, setIsVisible] = useState(false);
 
     useEffect(() => {
         setIsVisible(true);
     }, []);
-
-    // Function to generate a random question number within the valid range
-    const generateRandomQuestion = () => {
-        setQuestion_num(Math.floor(Math.random() * about.about.length));
-    };
 
     return(
         <Element name="About" className='relative py-12 sm:py-16 md:py-20 px-4 sm:px-6 md:px-8 lg:px-16 animated-bg'>
@@ -153,57 +145,6 @@ const About = () =>{
                                     </div>
                                 </div>
                             </div>
-                        </div>
-                    </div>
-                </div>
-
-                {/* Interactive Q&A Section */}
-                <div className="glass rounded-2xl p-6 sm:p-8 hover:shadow-glow transition-all duration-300">
-                    <div className="text-center mb-6 sm:mb-8">
-                        <h3 className="font-family_header2 text-xl sm:text-2xl font-bold text-white mb-2">
-                            Get to Know Me Better
-                        </h3>
-                        <p className="text-gray-400 text-sm sm:text-base">Click the refresh button to discover random facts about me</p>
-                    </div>
-                    
-                    <div className="max-w-2xl mx-auto">
-                        <div className="space-y-4 sm:space-y-6">
-                            <div className="flex items-start gap-3 sm:gap-4">
-                                <div className="w-8 h-8 sm:w-10 sm:h-10 bg-blue-500/20 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                                    <svg className="w-4 h-4 sm:w-5 sm:h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                                    </svg>
-                                </div>
-                                <div className="bg-background-300 rounded-2xl p-3 sm:p-4 flex-1">
-                                    <p className="text-white font-medium text-sm sm:text-base">{about.about[question_num].question}</p>
-                                </div>
-                            </div>
-                            
-                            <div className="flex items-start gap-3 sm:gap-4 justify-end">
-                                <div className="bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl p-3 sm:p-4 flex-1">
-                                    <p className="text-white font-medium text-sm sm:text-base">{about.about[question_num].answer}</p>
-                                </div>
-                                <div className="w-8 h-8 sm:w-10 sm:h-10 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                                    <svg className="w-4 h-4 sm:w-5 sm:h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                                    </svg>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div className="flex justify-center mt-6 sm:mt-8">
-                            <button 
-                                onClick={generateRandomQuestion}
-                                className="group relative px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl font-semibold text-white hover:from-blue-500 hover:to-purple-500 transition-all duration-300 transform hover:scale-105 glow text-sm sm:text-base"
-                            >
-                                <span className="relative z-10 flex items-center gap-2">
-                                    <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
-                                    </svg>
-                                    Ask Another Question
-                                </span>
-                                <div className="absolute inset-0 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-sm"></div>
-                            </button>
                         </div>
                     </div>
                 </div>
