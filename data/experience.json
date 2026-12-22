@@ -37,18 +37,6 @@
             "description": "Automated and optimised MTR station workflows with Python, Jenkins, Kubernetes, and Docker, enhancing deployment reliability and data processing efficiency."
         },
         {
-            "name": "FDM Group",
-            "title": "Consultant",
-            "mode": "Full-time",
-            "time": "Jul 2025 - Jun 2026",
-            "present": false,
-            "location": "Hong Kong SAR, Hybrid",
-            "techs": ["Java", "Spring Boot", "SQL", "UNIX"],
-            "link": "https://www.fdmgroup.com/",
-            "category": "professional",
-            "description": "Completed FDM Group consultant training in Java, SQL, UNIX, and system design, building core software engineering skills before later client and full-time roles."
-        },
-        {
             "name": "USThing",
             "title": "Core Web Developer",
             "mode": "Part-time",
