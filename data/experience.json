@@ -10,11 +10,11 @@
             "techs": ["Python", "RAG", "LLM", "TypeScript", "Full Stack Development"],
             "link": "https://www.chevalier.com/",
             "category": "professional",
-            "description": "Building AI solutions and full-stack applications, including retrieval-augmented generation workflows for production use."
+            "description": "Build AI products and full-stack systems that turn internal knowledge and operational data into tools teams can use. Design retrieval-augmented generation workflows, connect large language models to business applications, and ship reliable Python and TypeScript services from prototype through production."
         },
         {
             "name": "PetWellHK",
-            "title": "Developer",
+            "title": "Founding Engineer",
             "mode": "Part-time",
             "time": "Nov 2025 - Present",
             "present": true,
@@ -22,7 +22,7 @@
             "techs": ["Expo", "React Native", "TypeScript", "TailwindCSS", "GraphQL", "AWS"],
             "link": "https://petwellhk.com/",
             "category": "volunteer",
-            "description": "Launched and scaled a mobile app for pet owners, automating registration and core features with AWS, achieving 2,000+ installs."
+            "description": "Launched and scaled a mobile app for pet owners, automating registration and core features with AWS, achieving 5,000+ installs."
         },
         {
             "name": "Hitachi Rail",

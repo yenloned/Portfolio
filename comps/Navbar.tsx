@@ -30,7 +30,7 @@ const Navbar = () => {
     }, []);
 
     const navItems = [
-        { name: "About", to: "About" },
+        { name: "Education", to: "Education" },
         { name: "Experience", to: "Experience" },
         { name: "Projects", to: "Project" },
         { name: "Contact", to: "Contact" }
@@ -86,7 +86,7 @@ const Navbar = () => {
                         {/* Logo/Brand */}
                         <div className="flex items-center">
                             <button 
-                                onClick={() => handleNavClick('About')}
+                                onClick={() => handleNavClick('NavBar')}
                                 className="group cursor-pointer"
                             >
                                 <div className="flex items-center gap-2">

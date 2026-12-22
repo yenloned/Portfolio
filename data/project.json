@@ -2,10 +2,12 @@
     "project":[
         {
             "name": "FaTone",
-            "techs": ["Expo", "React Native", "TypeScript", "Firebase", "RevenueCat"],
-            "tags": ["AI", "Mobile App", "Fully Responsive", "In-App Purchases"],
-            "description": "Hong Kong custom bouquet preview app: pick flowers and colours, generate an AI preview, then WhatsApp local florists for a quote.",
-            "demo_link": "https://apps.apple.com/hk/app/id6841753243"
+            "techs": ["Expo", "React Native", "TypeScript", "Firebase"],
+            "tags": ["AI", "Mobile App", "Fully Responsive"],
+            "description": "FaTone helps people in Hong Kong design a custom bouquet before they buy. Choose flowers, colours, shape, and wrapping, generate an AI preview of the arrangement, then send the look to a local florist on WhatsApp and ask for a quote.",
+            "demo_link": "https://fatone.hk",
+            "demo_label": "Web",
+            "ios_link": "https://apps.apple.com/hk/app/id6841753243"
         },
         {
             "name": "AI Story Video Generator",

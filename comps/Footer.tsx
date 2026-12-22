@@ -78,14 +78,14 @@ const Footer = () => {
                         {/* Quick Links */}
                         <div className="flex flex-wrap justify-center gap-4 sm:gap-8 mb-6 sm:mb-8">
                             <Link 
-                                to="About" 
+                                to="Education" 
                                 spy={true} 
                                 smooth={true} 
                                 offset={50} 
                                 duration={500}
                                 className="text-gray-400 hover:text-blue-400 transition-colors duration-300 font-family_body2 text-sm sm:text-base"
                             >
-                                About
+                                Education
                             </Link>
                             <Link 
                                 to="Experience" 

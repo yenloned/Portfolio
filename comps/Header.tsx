@@ -87,7 +87,7 @@ const Header = () => {
                     <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center mb-8 sm:mb-12 animate-slide-up px-4" style={{animationDelay: '0.3s'}}>
                         <Link 
                             activeClass="text-slate-50 duration-200" 
-                            to="About" 
+                            to="Education" 
                             spy={true} 
                             smooth={true} 
                             offset={50} 
@@ -115,7 +115,7 @@ const Header = () => {
                     <div className='flex justify-center animate-bounce-slow'>
                         <Link 
                             activeClass="text-slate-50 duration-200" 
-                            to="About" 
+                            to="Education" 
                             spy={true} 
                             smooth={true} 
                             offset={50} 
