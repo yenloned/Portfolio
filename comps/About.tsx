@@ -66,7 +66,7 @@ const About = () =>{
                             Who I Am
                         </h3>
                         <p className="font-family_body2 text-base sm:text-lg text-gray-300 leading-relaxed mb-6 sm:mb-8">
-                            Hi there! I am Rudy, a passionate software engineer with a strong foundation in computer science and a passion for building innovative solutions.
+                            Hi there! I am Rudy, an AI engineer and software engineer with a strong foundation in computer science and a passion for building innovative solutions.
                             Feel free to look around to know more about me!
                         </p>
                         

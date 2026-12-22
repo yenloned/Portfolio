@@ -3,7 +3,7 @@ import { useState, useEffect } from "react"
 
 const Footer = () => {
     const [currentYear, setCurrentYear] = useState("");
-    const lastUpdate = "27 Jan 2026";
+    const lastUpdate = "22 Dec 2026";
 
     useEffect(() => {
         setCurrentYear(new Date().getFullYear().toString());

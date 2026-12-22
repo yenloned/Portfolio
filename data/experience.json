@@ -1,6 +1,18 @@
 {
     "experience":[
         {
+            "name": "Chevalier Group",
+            "title": "AI Engineer",
+            "mode": "Full-time",
+            "time": "Sep 2026 - Present",
+            "present": true,
+            "location": "Hong Kong SAR",
+            "techs": ["Python", "RAG", "LLM", "TypeScript", "Full Stack Development"],
+            "link": "https://www.chevalier.com/",
+            "category": "professional",
+            "description": "Building AI solutions and full-stack applications, including retrieval-augmented generation workflows for production use."
+        },
+        {
             "name": "PetWellHK",
             "title": "Developer",
             "mode": "Part-time",
@@ -14,11 +26,11 @@
         },
         {
             "name": "Hitachi Rail",
-            "title": "Assoicate Software Engineer",
+            "title": "Software Engineer",
             "mode": "Contract",
-            "time": "Sep 2025 - Present",
-            "present": true,
-            "location": "Hong Kong SAR, ON",
+            "time": "Sep 2025 - Jun 2026",
+            "present": false,
+            "location": "Hong Kong SAR",
             "techs": ["Python", "Jenkins", "Kubernetes", "Docker", "UNIX", "VBA"],
             "link": "https://www.hitachirail.com/",
             "category": "professional",
@@ -28,13 +40,13 @@
             "name": "FDM Group",
             "title": "Consultant",
             "mode": "Full-time",
-            "time": "Jul 2025 - Present",
-            "present": true,
+            "time": "Jul 2025 - Jun 2026",
+            "present": false,
             "location": "Hong Kong SAR, Hybrid",
             "techs": ["Java", "Spring Boot", "SQL", "UNIX"],
             "link": "https://www.fdmgroup.com/",
             "category": "professional",
-            "description": "Trainee in FDM Group. Actively practicing core skills in Java, SQL, UNIX, and system design, ensuring comprehensive software engineering abilities."
+            "description": "Completed FDM Group consultant training in Java, SQL, UNIX, and system design, building core software engineering skills before later client and full-time roles."
         },
         {
             "name": "USThing",

@@ -1,6 +1,20 @@
 {
     "project":[
         {
+            "name": "FaTone",
+            "techs": ["Expo", "React Native", "TypeScript", "Firebase", "RevenueCat"],
+            "tags": ["AI", "Mobile App", "Fully Responsive", "In-App Purchases"],
+            "description": "Hong Kong custom bouquet preview app: pick flowers and colours, generate an AI preview, then WhatsApp local florists for a quote.",
+            "demo_link": "https://apps.apple.com/hk/app/id6841753243"
+        },
+        {
+            "name": "AI Story Video Generator",
+            "techs": ["Python", "Ollama", "Stable Diffusion", "TTS", "FFmpeg"],
+            "tags": ["AI", "Video Generation", "Local AI", "Automation"],
+            "description": "A fully local AI pipeline that turns a text keyword into a finished story or knowledge video with generated scripts, scene images, narration, and subtitles.",
+            "github_link": "https://github.com/yenloned/AIStoryVideoGenerator"
+        },
+        {
             "name": "To You, Coco",
             "techs": ["C#", "Unity", "LLM API", "FL Stduio"],
             "tags": ["Video Game", "Pixel Art", "Music Production", "AI"],

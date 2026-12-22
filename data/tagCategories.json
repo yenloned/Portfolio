@@ -11,6 +11,7 @@
             "Design Patterns",
             "Testing",
             "CI/CD",
+            "Automation",
             "Microservices",
             "API Design",
             "Performance Optimization",
@@ -20,6 +21,7 @@
         ],
         "Frontend": [
             "Fully Responsive",
+            "Mobile App",
             "Server Side Rendering",
             "API Search",
             "Tkinter GUI",
@@ -70,6 +72,8 @@
             "Pixel Art",
             "Music Production",
             "AI",
+            "Local AI",
+            "Video Generation",
             "Game",
             "Art",
             "Music",
@@ -91,6 +95,7 @@
             "ERP",
             "E-commerce",
             "Payment Processing",
+            "In-App Purchases",
             "Inventory Management"
         ],
         "Study": [

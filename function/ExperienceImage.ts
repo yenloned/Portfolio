@@ -9,9 +9,12 @@ import Others from "../media/experience/default_icon_company.png"
 import FDMGroup from "../media/experience/FDMGroup.jpg"
 import HitachiRail from "../media/experience/HitachiRail.jpeg"
 import PetWell from "../media/experience/petwell.png"
+import ChevalierGroup from "../media/experience/ChevalierGroup.jpg"
 
 export const ExperienceImage = (companyName: string) => {
     switch(companyName){
+        case "Chevalier Group":
+            return ChevalierGroup;
         case "PetWellHK":
             return PetWell;
         case "Hitachi Rail":

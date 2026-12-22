@@ -27,7 +27,7 @@ const Header = () => {
                             Rudy Yen
                         </h1>
                         <div className="text-lg sm:text-xl md:text-2xl text-gray-300 font-family_body2 max-w-2xl mx-auto leading-relaxed px-4">
-                            Full Stack Developer, Software Engineer, Game Developer...
+                            AI Engineer, Full Stack Developer, Software Engineer...
                         </div>
                         {/* Animated greeting */}
                         <div className='mb-6 sm:mb-8'>
